@@ -1,0 +1,6 @@
+name: "astrbot_plugin_wiki_crawler"
+display_name: "百科爬虫"
+version: "1.0.0"
+author: "new-maker"
+desc: "多平台百科搜索与内容抓取工具。支持萌娘百科、百度百科、维基百科(中/英)搜索和页面获取，返回 Markdown 格式内容。可作为 LLM Tool 供 AI 自动调用。"
+repo: ""
